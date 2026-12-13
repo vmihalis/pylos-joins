@@ -1,0 +1,9 @@
+{
+  "completed_rows": 1155,
+  "digest": "61fcfe939806fba0974384e7ad6a8e62fa3ed1b427d26f63ffacc03418cbd044",
+  "expected": 667590,
+  "flags": [],
+  "pairs": 667590,
+  "scope": "Same-face reuse triage only. Keys are volume, PDF page, xref.",
+  "state": "complete"
+}

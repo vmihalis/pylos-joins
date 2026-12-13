@@ -1,0 +1,119 @@
+[
+  {
+    "source": "Z191136_3840.jpg",
+    "box": [
+      683,
+      570,
+      950,
+      990
+    ],
+    "reference": [
+      "1",
+      "271",
+      "809"
+    ],
+    "best_window": [
+      0,
+      2,
+      0.0,
+      0.0
+    ],
+    "screen_hit": false,
+    "direct_tight_crop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "tight_hit": false,
+    "intermediate": "T1",
+    "long_side": 320,
+    "check": {
+      "mutual": 19,
+      "fit": 12,
+      "check": 7,
+      "fit_inliers": 12,
+      "check_inliers": 7,
+      "check_median_px": 0.9419,
+      "fit_hull_fraction": 0.1271
+    }
+  },
+  {
+    "source": "Z191136_3840.jpg",
+    "box": [
+      1530,
+      1440,
+      1895,
+      1575
+    ],
+    "reference": [
+      "2",
+      "94",
+      "382"
+    ],
+    "best_window": [
+      0,
+      4,
+      0.0,
+      0.0
+    ],
+    "screen_hit": false,
+    "direct_tight_crop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "tight_hit": false,
+    "intermediate": "Todd28382730071",
+    "long_side": 520,
+    "check": {
+      "mutual": 15,
+      "fit": 10,
+      "check": 5,
+      "fit_inliers": 10,
+      "check_inliers": 5,
+      "check_median_px": 1.4202,
+      "fit_hull_fraction": 0.0767
+    }
+  },
+  {
+    "source": "Frank54434528289_b.jpg",
+    "box": [
+      30,
+      201,
+      284,
+      294
+    ],
+    "reference": [
+      "2",
+      "94",
+      "382"
+    ],
+    "best_window": [
+      0,
+      3,
+      0.0,
+      0.0
+    ],
+    "screen_hit": false,
+    "direct_tight_crop": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "tight_hit": false,
+    "intermediate": "Todd28382730071",
+    "long_side": 520,
+    "check": {
+      "mutual": 39,
+      "fit": 26,
+      "check": 13,
+      "fit_inliers": 25,
+      "check_inliers": 13,
+      "check_median_px": 0.561,
+      "fit_hull_fraction": 0.3586
+    }
+  }
+]

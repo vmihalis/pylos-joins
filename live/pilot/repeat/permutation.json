@@ -1,0 +1,138 @@
+{
+  "E01": {
+    "old": "E13",
+    "order": "DACB"
+  },
+  "E02": {
+    "old": "E18",
+    "order": "BDAC"
+  },
+  "E03": {
+    "old": "E20",
+    "order": "DBAC"
+  },
+  "E04": {
+    "old": "E12",
+    "order": "CBDA"
+  },
+  "E05": {
+    "old": "E14",
+    "order": "ACBD"
+  },
+  "E06": {
+    "old": "E23",
+    "order": "DBCA"
+  },
+  "E07": {
+    "old": "E06",
+    "order": "ADCB"
+  },
+  "E08": {
+    "old": "E22",
+    "order": "CDBA"
+  },
+  "E09": {
+    "old": "E02",
+    "order": "BCDA"
+  },
+  "E10": {
+    "old": "E07",
+    "order": "ADBC"
+  },
+  "E11": {
+    "old": "E01",
+    "order": "ABDC"
+  },
+  "E12": {
+    "old": "E05",
+    "order": "CDAB"
+  },
+  "E13": {
+    "old": "E15",
+    "order": "ACDB"
+  },
+  "E14": {
+    "old": "E21",
+    "order": "DABC"
+  },
+  "E15": {
+    "old": "E11",
+    "order": "BDAC"
+  },
+  "E16": {
+    "old": "E19",
+    "order": "BADC"
+  },
+  "E17": {
+    "old": "E24",
+    "order": "CADB"
+  },
+  "E18": {
+    "old": "E16",
+    "order": "BCDA"
+  },
+  "E19": {
+    "old": "E17",
+    "order": "BADC"
+  },
+  "E20": {
+    "old": "E08",
+    "order": "DBCA"
+  },
+  "E21": {
+    "old": "E09",
+    "order": "ADCB"
+  },
+  "E22": {
+    "old": "E03",
+    "order": "DBCA"
+  },
+  "E23": {
+    "old": "E10",
+    "order": "BCAD"
+  },
+  "E24": {
+    "old": "E04",
+    "order": "BACD"
+  },
+  "P01": {
+    "old": "P05",
+    "order": "CABD"
+  },
+  "P02": {
+    "old": "P03",
+    "order": "CBAD"
+  },
+  "P03": {
+    "old": "P07",
+    "order": "BDCA"
+  },
+  "P04": {
+    "old": "P04",
+    "order": "CDBA"
+  },
+  "P05": {
+    "old": "P08",
+    "order": "DBAC"
+  },
+  "P06": {
+    "old": "P01",
+    "order": "DACB"
+  },
+  "P07": {
+    "old": "P06",
+    "order": "BACD"
+  },
+  "P08": {
+    "old": "P02",
+    "order": "ACBD"
+  },
+  "P09": {
+    "old": "P10",
+    "order": "CABD"
+  },
+  "P10": {
+    "old": "P09",
+    "order": "ADCB"
+  }
+}

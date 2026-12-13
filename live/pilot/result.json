@@ -1,0 +1,308 @@
+{
+  "E": {
+    "cases": {
+      "E01": {
+        "assisted": "N",
+        "opencv": "N",
+        "pixels": "C",
+        "truth": "N"
+      },
+      "E02": {
+        "assisted": "B",
+        "opencv": "B",
+        "pixels": "B",
+        "truth": "N"
+      },
+      "E03": {
+        "assisted": "C",
+        "opencv": "C",
+        "pixels": "B",
+        "truth": "C"
+      },
+      "E04": {
+        "assisted": "C",
+        "opencv": "C",
+        "pixels": "C",
+        "truth": "N"
+      },
+      "E05": {
+        "assisted": "C",
+        "opencv": "C",
+        "pixels": "C",
+        "truth": "C"
+      },
+      "E06": {
+        "assisted": "C",
+        "opencv": "C",
+        "pixels": "C",
+        "truth": "C"
+      },
+      "E07": {
+        "assisted": "N",
+        "opencv": "N",
+        "pixels": "D",
+        "truth": "N"
+      },
+      "E08": {
+        "assisted": "D",
+        "opencv": "N",
+        "pixels": "D",
+        "truth": "D"
+      },
+      "E09": {
+        "assisted": "A",
+        "opencv": "A",
+        "pixels": "A",
+        "truth": "A"
+      },
+      "E10": {
+        "assisted": "D",
+        "opencv": "N",
+        "pixels": "D",
+        "truth": "N"
+      },
+      "E11": {
+        "assisted": "A",
+        "opencv": "A",
+        "pixels": "A",
+        "truth": "N"
+      },
+      "E12": {
+        "assisted": "B",
+        "opencv": "N",
+        "pixels": "C",
+        "truth": "N"
+      },
+      "E13": {
+        "assisted": "D",
+        "opencv": "D",
+        "pixels": "D",
+        "truth": "D"
+      },
+      "E14": {
+        "assisted": "D",
+        "opencv": "N",
+        "pixels": "D",
+        "truth": "N"
+      },
+      "E15": {
+        "assisted": "B",
+        "opencv": "B",
+        "pixels": "B",
+        "truth": "B"
+      },
+      "E16": {
+        "assisted": "C",
+        "opencv": "C",
+        "pixels": "C",
+        "truth": "A"
+      },
+      "E17": {
+        "assisted": "N",
+        "opencv": "N",
+        "pixels": "A",
+        "truth": "A"
+      },
+      "E18": {
+        "assisted": "C",
+        "opencv": "N",
+        "pixels": "C",
+        "truth": "N"
+      },
+      "E19": {
+        "assisted": "C",
+        "opencv": "C",
+        "pixels": "C",
+        "truth": "N"
+      },
+      "E20": {
+        "assisted": "C",
+        "opencv": "C",
+        "pixels": "C",
+        "truth": "C"
+      },
+      "E21": {
+        "assisted": "B",
+        "opencv": "B",
+        "pixels": "B",
+        "truth": "B"
+      },
+      "E22": {
+        "assisted": "A",
+        "opencv": "A",
+        "pixels": "A",
+        "truth": "A"
+      },
+      "E23": {
+        "assisted": "D",
+        "opencv": "N",
+        "pixels": "D",
+        "truth": "N"
+      },
+      "E24": {
+        "assisted": "B",
+        "opencv": "B",
+        "pixels": "B",
+        "truth": "N"
+      }
+    },
+    "n": 24,
+    "paired": {
+      "opencv vs assisted": {
+        "losses": 1,
+        "ties": 18,
+        "wins": 5
+      },
+      "opencv vs pixels": {
+        "losses": 2,
+        "ties": 14,
+        "wins": 8
+      },
+      "pixels vs assisted": {
+        "losses": 3,
+        "ties": 20,
+        "wins": 1
+      }
+    },
+    "totals": {
+      "assisted": {
+        "correct": 12,
+        "correct_absent": 2,
+        "false_accept": 10,
+        "invalid": 0,
+        "positive_hit": 10,
+        "rejected_positive": 1,
+        "wrong_positive": 1
+      },
+      "opencv": {
+        "correct": 16,
+        "correct_absent": 7,
+        "false_accept": 5,
+        "invalid": 0,
+        "positive_hit": 9,
+        "rejected_positive": 2,
+        "wrong_positive": 1
+      },
+      "pixels": {
+        "correct": 10,
+        "correct_absent": 0,
+        "false_accept": 12,
+        "invalid": 0,
+        "positive_hit": 10,
+        "rejected_positive": 0,
+        "wrong_positive": 2
+      }
+    }
+  },
+  "P": {
+    "cases": {
+      "P01": {
+        "assisted": "B",
+        "opencv": "B",
+        "pixels": "B",
+        "truth": "B"
+      },
+      "P02": {
+        "assisted": "C",
+        "opencv": "C",
+        "pixels": "C",
+        "truth": "C"
+      },
+      "P03": {
+        "assisted": "N",
+        "opencv": "N",
+        "pixels": "N",
+        "truth": "N"
+      },
+      "P04": {
+        "assisted": "A",
+        "opencv": "A",
+        "pixels": "A",
+        "truth": "A"
+      },
+      "P05": {
+        "assisted": "A",
+        "opencv": "A",
+        "pixels": "A",
+        "truth": "A"
+      },
+      "P06": {
+        "assisted": "N",
+        "opencv": "N",
+        "pixels": "N",
+        "truth": "N"
+      },
+      "P07": {
+        "assisted": "B",
+        "opencv": "B",
+        "pixels": "B",
+        "truth": "B"
+      },
+      "P08": {
+        "assisted": "N",
+        "opencv": "N",
+        "pixels": "N",
+        "truth": "N"
+      },
+      "P09": {
+        "assisted": "N",
+        "opencv": "N",
+        "pixels": "N",
+        "truth": "N"
+      },
+      "P10": {
+        "assisted": "N",
+        "opencv": "N",
+        "pixels": "N",
+        "truth": "N"
+      }
+    },
+    "n": 10,
+    "paired": {
+      "opencv vs assisted": {
+        "losses": 0,
+        "ties": 10,
+        "wins": 0
+      },
+      "opencv vs pixels": {
+        "losses": 0,
+        "ties": 10,
+        "wins": 0
+      },
+      "pixels vs assisted": {
+        "losses": 0,
+        "ties": 10,
+        "wins": 0
+      }
+    },
+    "totals": {
+      "assisted": {
+        "correct": 10,
+        "correct_absent": 5,
+        "false_accept": 0,
+        "invalid": 0,
+        "positive_hit": 5,
+        "rejected_positive": 0,
+        "wrong_positive": 0
+      },
+      "opencv": {
+        "correct": 10,
+        "correct_absent": 5,
+        "false_accept": 0,
+        "invalid": 0,
+        "positive_hit": 5,
+        "rejected_positive": 0,
+        "wrong_positive": 0
+      },
+      "pixels": {
+        "correct": 10,
+        "correct_absent": 5,
+        "false_accept": 0,
+        "invalid": 0,
+        "positive_hit": 5,
+        "rejected_positive": 0,
+        "wrong_positive": 0
+      }
+    }
+  }
+}

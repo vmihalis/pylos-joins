@@ -1,0 +1,28 @@
+Pylos Linear B photographs | Development only | 13 December 2026
+
+Five Wikimedia Commons originals. Image contents unchanged. Local filenames shortened.
+Two files show the same tablet Tn 316. Use to detect repeated views, not to train or score a blind join study.
+Photo credit and source for each JPEG follow. Preserve attribution and license information.
+License for each photograph as indicated on the source page is Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+Please identify modifications and apply ShareAlike to shared adaptations. Other rights may apply.
+
+T1.jpg   PY Tn 316   Photo by Zunkir   2023-04-11   3138 x 4773 px
+https://commons.wikimedia.org/wiki/File:Linear_B_tablet_offerings_Zeus_Hera_Tn316.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+T2.jpg   PY Tn 316   Photo by Zde   2019-06-11   3185 x 4778 px
+https://commons.wikimedia.org/wiki/File:Linear_B_tablet,_Pylos,_13th_century_BC,_NAMA_Tn_316,_191137.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Es727.jpg   PY Es 727   Photo by Zunkir   2023-04-11   2571 x 1076 px
+https://commons.wikimedia.org/wiki/File:Linear_B_tablet_Pylos_offerings_Poseidon_Es_727.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Un718.jpg   PY Un 718   Photo by Zunkir   2023-04-11   2996 x 4514 px
+https://commons.wikimedia.org/wiki/File:Linear_B_tablet_Pylos_offerings_Poseidon_Un_718.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+An657.jpg   PY An 657   Photo by Zde   2019-06-11   5163 x 3442 px
+https://commons.wikimedia.org/wiki/File:Linear_B_tablet,_Pylos,_13th_century_BC,_NAMA_An_657,_191138.jpg
+https://creativecommons.org/licenses/by-sa/4.0/

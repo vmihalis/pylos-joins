@@ -1,0 +1,14 @@
+{
+  "pixels": {
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "P": "BCNAANBNNN",
+    "E": "CBBCCCDDADACDDBCACCCBADB"
+  },
+  "assisted": {
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "P": "BCNAANBNNN",
+    "E": "NBCCCCNDADABDDBCNCCCBADB"
+  }
+}

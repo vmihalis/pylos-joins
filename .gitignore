@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.env*
+inputs/
+output/
+*.db*
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.log
+*.zip
+*.pyc

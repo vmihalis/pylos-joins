@@ -1,0 +1,688 @@
+{
+  "opencv": "5.1.0",
+  "controls": [
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "T1",
+      "inside_at": [],
+      "hit": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Todd28382730071",
+      "inside_at": [
+        520
+      ],
+      "hit": true
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Todd28382730071",
+      "inside_at": [
+        320,
+        520
+      ],
+      "hit": true
+    }
+  ],
+  "results": [
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "T1",
+      "edge": 320,
+      "mutual": 8,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "T1",
+      "edge": 520,
+      "mutual": 7,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "T2",
+      "edge": 320,
+      "mutual": 6,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "T2",
+      "edge": 520,
+      "mutual": 13,
+      "candidate": false,
+      "fit": 8,
+      "fit_ok": 8,
+      "check": 5,
+      "check_ok": 3,
+      "check_median": 1.472,
+      "reference_hull": 0.1045,
+      "display_center": [
+        786.7000122070312,
+        870.47998046875
+      ]
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Es727",
+      "edge": 320,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Es727",
+      "edge": 520,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Un718",
+      "edge": 320,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Un718",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "An657",
+      "edge": 320,
+      "mutual": 5,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "An657",
+      "edge": 520,
+      "mutual": 8,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Todd28382730071",
+      "edge": 320,
+      "mutual": 18,
+      "candidate": false,
+      "fit": 12,
+      "fit_ok": 11,
+      "check": 6,
+      "check_ok": 4,
+      "check_median": 0.78,
+      "reference_hull": 0.0584,
+      "display_center": [
+        1694.6700439453125,
+        1529.93994140625
+      ]
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Todd28382730071",
+      "edge": 520,
+      "mutual": 28,
+      "candidate": true,
+      "fit": 18,
+      "fit_ok": 17,
+      "check": 10,
+      "check_ok": 8,
+      "check_median": 0.865,
+      "reference_hull": 0.0779,
+      "display_center": [
+        1694.6700439453125,
+        1540.8199462890625
+      ]
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Mollerus",
+      "edge": 320,
+      "mutual": 6,
+      "candidate": false
+    },
+    {
+      "group": "Z191136_3840.jpg",
+      "ref": "Mollerus",
+      "edge": 520,
+      "mutual": 8,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "T1",
+      "edge": 320,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "T1",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "T2",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "T2",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Es727",
+      "edge": 320,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Es727",
+      "edge": 520,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Un718",
+      "edge": 320,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Un718",
+      "edge": 520,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "An657",
+      "edge": 320,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "An657",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Todd28382730071",
+      "edge": 320,
+      "mutual": 15,
+      "candidate": true,
+      "fit": 10,
+      "fit_ok": 10,
+      "check": 5,
+      "check_ok": 4,
+      "check_median": 0.468,
+      "reference_hull": 0.028,
+      "display_center": [
+        72.05000305175781,
+        254.89999389648438
+      ]
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Todd28382730071",
+      "edge": 520,
+      "mutual": 15,
+      "candidate": true,
+      "fit": 10,
+      "fit_ok": 10,
+      "check": 5,
+      "check_ok": 5,
+      "check_median": 1.036,
+      "reference_hull": 0.0214,
+      "display_center": [
+        68.62999725341797,
+        254.89999389648438
+      ]
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Mollerus",
+      "edge": 320,
+      "mutual": 24,
+      "candidate": true,
+      "fit": 16,
+      "fit_ok": 16,
+      "check": 8,
+      "check_ok": 8,
+      "check_median": 1.114,
+      "reference_hull": 0.2051,
+      "display_center": [
+        463.0899963378906,
+        538.1400146484375
+      ]
+    },
+    {
+      "group": "Frank54434528289_b.jpg",
+      "ref": "Mollerus",
+      "edge": 520,
+      "mutual": 27,
+      "candidate": true,
+      "fit": 18,
+      "fit_ok": 18,
+      "check": 9,
+      "check_ok": 9,
+      "check_median": 0.388,
+      "reference_hull": 0.3278,
+      "display_center": [
+        450.4700012207031,
+        553.489990234375
+      ]
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "T1",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "T1",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "T2",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "T2",
+      "edge": 520,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "Es727",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "Es727",
+      "edge": 520,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "Un718",
+      "edge": 320,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "Un718",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "An657",
+      "edge": 320,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "An657",
+      "edge": 520,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "Todd28382730071",
+      "edge": 320,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "Todd28382730071",
+      "edge": 520,
+      "mutual": 4,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "Mollerus",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Frank54434585698_b.jpg",
+      "ref": "Mollerus",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "T1",
+      "edge": 320,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "T1",
+      "edge": 520,
+      "mutual": 4,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "T2",
+      "edge": 320,
+      "mutual": 6,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "T2",
+      "edge": 520,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "Es727",
+      "edge": 320,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "Es727",
+      "edge": 520,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "Un718",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "Un718",
+      "edge": 520,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "An657",
+      "edge": 320,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "An657",
+      "edge": 520,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "Todd28382730071",
+      "edge": 320,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "Todd28382730071",
+      "edge": 520,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "Mollerus",
+      "edge": 320,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "HerrGutmannsWiki_2025_case_1280.jpg",
+      "ref": "Mollerus",
+      "edge": 520,
+      "mutual": 4,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "T1",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "T1",
+      "edge": 520,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "T2",
+      "edge": 320,
+      "mutual": 4,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "T2",
+      "edge": 520,
+      "mutual": 4,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "Es727",
+      "edge": 320,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "Es727",
+      "edge": 520,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "Un718",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "Un718",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "An657",
+      "edge": 320,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "An657",
+      "edge": 520,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "Todd28382730071",
+      "edge": 320,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "Todd28382730071",
+      "edge": 520,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "Mollerus",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Clutario_2008_case_1280_v2.jpg",
+      "ref": "Mollerus",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "T1",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "T1",
+      "edge": 520,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "T2",
+      "edge": 320,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "T2",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "Es727",
+      "edge": 320,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "Es727",
+      "edge": 520,
+      "mutual": 1,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "Un718",
+      "edge": 320,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "Un718",
+      "edge": 520,
+      "mutual": 0,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "An657",
+      "edge": 320,
+      "mutual": 5,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "An657",
+      "edge": 520,
+      "mutual": 3,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "Todd28382730071",
+      "edge": 320,
+      "mutual": 4,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "Todd28382730071",
+      "edge": 520,
+      "mutual": 7,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "Mollerus",
+      "edge": 320,
+      "mutual": 2,
+      "candidate": false
+    },
+    {
+      "group": "Todd28178236870.jpg",
+      "ref": "Mollerus",
+      "edge": 520,
+      "mutual": 3,
+      "candidate": false
+    }
+  ]
+}

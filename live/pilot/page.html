@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Pylos · A test of visual matching</title>
+<style>
+:root{--ink:#192e30;--muted:#465d60;--bg:#f6f4ed;--paper:#fffefa;--line:#dcded6;--teal:#106657;--red:#9e3929}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.48 system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:28px 24px}
+header{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--ink);padding-bottom:14px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+h1,h2{font:normal clamp(2.1rem,5vw,3.55rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:.54em 0 .25em}
+h2{font-size:clamp(1.65rem,3vw,2.1rem)}p{max-width:48rem;margin:.6em 0 .9em}
+.lead{font-size:1.1rem;max-width:44rem}
+section{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:20px 0}
+section h2{margin-top:0}
+small,.hint,footer{color:var(--muted);font-size:.875rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:11px 7px}
+td:first-child,th:first-child{text-align:left;padding-left:0}th{font-size:.8rem;font-weight:650;color:var(--muted)}
+td:first-child{font-weight:630}.val{font-weight:750;color:var(--teal)}
+nav,.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button,select{cursor:pointer;border:1px solid #a6b5af;color:var(--ink);background:white;border-radius:7px;padding:.55em .82em;font:inherit;max-width:100%}
+button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+button:focus-visible,select:focus-visible{outline:3px solid #df8a45}
+label{font-size:.91rem}#lineup{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:15px 0}
+figure{margin:0;border:1px solid var(--line);border-radius:6px;background:white;overflow:hidden;min-width:0}
+figcaption{padding:6px 8px 1px;font-size:.85rem;display:flex;justify-content:space-between}
+figure img{width:100%;height:auto;display:block}figure.true{border:2px solid var(--teal)}
+.scores{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.scores div{padding:9px 13px;background:#f1f2ec;border-radius:5px}
+.scores b{display:block;font-size:1.2rem}.right{color:var(--teal)}.wrong{color:var(--red)}summary{cursor:pointer;font-weight:650}
+footer{border-top:1px solid var(--line);padding-top:12px;margin-top:22px}
+@media(max-width:660px){main{padding:18px 12px}section{padding:15px 10px}body{font-size:15px}th,td{font-size:.77rem;padding:10px 3px}th{line-height:1.2}#lineup,.scores{grid-template-columns:1fr 1fr}figure:first-child{grid-column:1/3;max-width:250px;justify-self:center}header{font-size:.67rem}button,select{font-size:.87rem}.scores div{padding:8px}.scores small{font-size:.8rem}}
+</style><main>
+<header><span>Pylos &nbsp; / &nbsp; Visual matching</span><span>13 Dec 2026</span></header>
+<h1>When is there a match?</h1>
+<p class=lead>All three methods recognized the same tablets in photographs. When the correct broken edge was missing, they often picked an unrelated piece. OpenCV made the fewest of those mistakes in both runs.</p>
+<section>
+<h2>Three methods, two tasks</h2>
+<nav><button id=first aria-pressed=true>Original run</button><button id=second aria-pressed=false>Shuffled repeat</button></nav>
+<table><thead><tr><th>Method</th><th>Same tablet<br>correct</th><th>Simulated<br>correct</th><th>Mate<br>found</th><th>False<br>matches</th></tr></thead><tbody id=results></tbody></table>
+<p class=hint id=context></p>
+<p><b>Photographs.</b> Five photos of four tablets appeared twice each, once with a match and once without. A correct answer identified the tablet or rejected all four choices.</p>
+<p><b>Simulated breaks.</b> Each of 24 cases had four possible partners. Twelve had a true mate. The other twelve had none. Always declining would score 12/24. False matches count choices made when no mate was present. Lower is better.</p>
+</section>
+<section>
+<h2>Inspect the edge decisions</h2>
+<p>Compare the query with A through D. The numbers above the candidates are OpenCV’s mean contour distances in pixels. A lower value means a closer fit after alignment.</p>
+<div class=controls><button id=prev aria-label="Previous case">←</button><select id=case aria-label="Simulated trial"></select><button id=next aria-label="Next case">→</button><label><input type=checkbox id=absent> Only missing mates</label><label><input type=checkbox id=disagree> Only disagreements</label></div>
+<div id=lineup></div><div class=scores id=decisions aria-live=polite></div><p class=hint id=note></p>
+</section>
+<details open><summary>How to read this pilot</summary>
+<p>Each model run used a separate GPT-6.3 Astra agent at high reasoning effort. One received anonymous sheets of images. A second received the same sheets with OpenCV scores and suggested decisions. OpenCV ran on the underlying pixels. The two model agents in the shuffled repeat were fresh. The letters here are mapped back to the original order.</p>
+<p>OpenCV matched photographs using RootSIFT features and a geometric consistency check. It matched simulated outlines using the mean distance in both directions, requiring at most 3 pixels and a 22% advantage over the runner-up. The profiles were already oriented. There was no depth measurement.</p>
+<p>These are small development tests. Multiple decisions share an object, the project had seen these photos before, and the repeat adds no new cases. Shared storage limits blinding. No method was tested on authenticated, separately imaged Pylos joins. A model advantage and a new physical join both remain unproven.</p>
+</details>
+<footer>Pylos Linear B research &nbsp; · &nbsp; Pilot A &nbsp; · &nbsp; The explorer contains the simulated profiles and saved decisions. Source photographs are excluded.</footer>
+</main>
+<script>
+const data=/*DATA*/null, $=s=>document.getElementById(s),methods={opencv:'OpenCV',pixels:'Astra 6.3',assisted:'Astra + OpenCV'};
+let run=0;
+function update(){
+ const t=data.runs[run];$('first').setAttribute('aria-pressed',run===0);$('second').setAttribute('aria-pressed',run===1);
+ $('results').innerHTML=Object.entries(methods).map(([k,m])=>{
+ const s=t.E.totals[k];return '<tr><td>'+m+'</td><td>'+t.P.totals[k].correct+'/10</td><td class=val>'+s.correct+'/24</td><td>'+s.positive_hit+'/12</td><td>'+s.false_accept+'/12</td></tr>'}).join('');
+ $('context').textContent=run?'Compared with the original run, OpenCV kept 24 of 24 edge decisions, vision alone kept 22 and assisted vision kept 21. New agents and shuffled choices changed together.':'The first run used a fixed answer key, choices and software cutoffs recorded before model inference.';
+ const prev=$('case').value,rows=Object.entries(t.E.cases).filter(([k,r])=>(!$('absent').checked||r.truth==='N')&&(!$('disagree').checked||new Set(Object.keys(methods).map(m=>r[m])).size>1));
+ $('case').replaceChildren(...rows.map(([k])=>new Option(k,k)));if(rows.some(([k])=>prev===k))$('case').value=prev;show();
+}
+function show(){
+ const k=$('case').value,r=data.runs[run].E.cases[k];
+ $('lineup').innerHTML=data.images[k].map((src,i)=>{const l='QABCD'[i];return '<figure class="'+(r.truth===l?'true':'')+'"><figcaption><b>'+(i?l:'Query')+'</b><span>'+(i?data.cv[k].stats[i-1].toFixed(2)+' px':'')+'</span></figcaption><img width=340 height=172 alt="Edge profile '+l+'" src="data:image/png;base64,'+src+'"></figure>'}).join('');
+ $('decisions').innerHTML=Object.entries({truth:'True mate',...methods}).map(([id,m])=>'<div><small>'+m+'</small><b class="'+(id==='truth'?'':r[id]===r.truth?'right':'wrong')+'">'+(r[id]==='N'?'None':r[id])+(id==='truth'?'':r[id]===r.truth?' ✓':' ×')+'</b></div>').join('');
+ $('note').textContent=(r.truth==='N'?'No candidate came from the same break.':'The actual partner is '+r.truth+'.')+' The simulated wear was '+data.keys[k].wear+'.';
+}
+function step(d){const c=$('case');c.selectedIndex=(c.selectedIndex+d+c.length)%c.length;show()}
+$('first').onclick=()=>{run=0;update()};$('second').onclick=()=>{run=1;update()};$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+$('case').onchange=show;$('absent').onchange=$('disagree').onchange=update;update();
+</script></html>

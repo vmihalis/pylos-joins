@@ -1,0 +1,23 @@
+{
+  "pilot_lock": "be1ddc37a7bccdcb01fe11777a8c47f8320a8ecb89629d8e6939ca17c5cd3fa9",
+  "scope": "exploratory same trials under reordered rows and columns, fresh model calls, unchanged cutoffs",
+  "seed": 66343,
+  "sha256": {
+    "advice.txt": "f984f7626f86decdf386d1c72ad780fd9a63167fb8d2811a70d32944c2549d6f",
+    "bench.py": "8830711ad4620a26e3283fa664f0e7b15fab1216a0291f1a98a749761ab8413f",
+    "e1.png": "b88e39079fb3333e099cb3fb8c3e0102251ee0b2c1a9dc472ae1fbb2f2baa0d4",
+    "e2.png": "0871ca37a48fa99589d91b26e0062062c3d7954439dbb708e7213841f38a0e71",
+    "e3.png": "868e8b525d8e7bbca919384cc6a58e5d4d16fab5525381f89499bff3ba102604",
+    "e4.png": "b35287516e8c887e6e0117eb64c0563f21147025a6b4478c0e3d1cc32be070dd",
+    "e5.png": "204609f28955faa7d795c000f993bc82bc6a1cd961ef9a83598f7c28ae56d5a5",
+    "e6.png": "3dbcd3742c08938cdcaaa491e01dec1e7c25ccb09c7e7f6083fd9fa597b6eaf4",
+    "opencv.json": "39ed6b6ff60a5d41803c1ffb286cedf42dd829b571c096ca261a64920c0cf87e",
+    "p1.png": "37bb47663229929e75ecf6a7fc79fe0269a84cd55486763960bbc1127f0c5fd3",
+    "p2.png": "c9408173cf33ed781f3bbbc39faa4bb9787e23c729e100cd70426b162955ab8b",
+    "p3.png": "3a834a4797fe4eca7c3361fbe91521d2b7e2a7acda672a5c5e787334e14f0000",
+    "p4.png": "4f6d2165324a841f058b0f3320a484b0ac715a047e172562c82164ba4734a0ce",
+    "p5.png": "2ef26e889cd1fd57888c02d2630322f565f6228f1481e0a9ac878b838df131a9",
+    "permutation.json": "e2a3660f0ec16a0fe4ef568ade6f3decb9f038e8af0b6a5753218900d4973b2b",
+    "reorder.py": "b4e04d055564782c96d92a418af5b0f1a69052e41fbd44aaeffe287e9a76bcf6"
+  }
+}

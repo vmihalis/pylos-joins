@@ -1,0 +1,24 @@
+{
+  "code_scope": "model inputs, reference inputs, target key and software frozen before agent inference",
+  "fitz": "1.26.6",
+  "numpy": "2.3.5",
+  "opencv": "5.1.0",
+  "seed": 612139,
+  "sha256": {
+    "PLAN.md": "f7cc25e7bab3d74f8d64309b64358766d441d92ea55b7285b2cff35d3c387111",
+    "bench.py": "8830711ad4620a26e3283fa664f0e7b15fab1216a0291f1a98a749761ab8413f",
+    "e1.png": "cb71cdc93180c6bdab2b3baa87f89295195ca8fb2ad7b19336ddb1d92b100f6a",
+    "e2.png": "c71038d09cb13a17c2199d7fd05abb4bfbcc8faec81cd1ddce980ff47dc2dea6",
+    "e3.png": "be7defda02891178d10239e1db73c6fa9529ea09db957e0a7c152f70cf628b30",
+    "e4.png": "d2746159adfd58f71b48d2a194da280d6f6606029d4f4dca6f02b6e9f0523598",
+    "e5.png": "b0cee4ef92a1b79f156637a3c9fb5dcd7f1a738f16a22fabd82b7982789326c0",
+    "e6.png": "48b75cfddeee698b9325b6bd26590c523e4fe6201c5d7502072e4d25e6882d9d",
+    "keys.json": "3275d34902d27be2bc8a370035fe79066c78b8a983f8098b08cc5e106ad7d680",
+    "opencv.json": "e87ba48970d871ac10c39f885679ba45ef4310297588be113ac8465b9aa17a27",
+    "p1.png": "4d3aa5b7b10e4cee11a4c73832d494d51f9ba6b6482fcae0dce4c4d4b490efb0",
+    "p2.png": "99704086ccba7902a3c70dd267159e8a3216de6578db912208352a892cc4c959",
+    "p3.png": "b2559fe392c2c3d64a6d7db1381cce6e53d085839e4fe7076751e894200e3e5c",
+    "p4.png": "419425a42b51eb536bf117f4ea2509f59366209577464dfdd38a62fb1eecfd0e",
+    "p5.png": "12a5a8905311b91a2c2f47c672baf64a7dc9f6233d95a2c8fdf1bc0521a800ee"
+  }
+}
